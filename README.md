@@ -1,16 +1,42 @@
-## Hi there 👋
+# Olalekan Adekola
 
-<!--
-**lexyblazy/lexyblazy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Backend Engineer building distributed blockchain and financial infrastructure.
 
-Here are some ideas to get you started:
+I design and operate multichain wallet systems, indexing pipelines, transaction processing workflows, and deterministic ledger architectures. My focus is on correctness, storage modeling, and long-term system reliability in high-throughput environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧱 Architecture Focus
+
+- Blockchain indexing & ingestion (EVM, Solana, Bitcoin)
+- Multichain wallet infrastructure
+- Transaction lifecycle processing
+- Append-only ledger modeling & state reconstruction
+- Distributed backend systems & async workers
+- SQL schema design & query optimization
+- Production API design (REST)
+- Observability & reliability engineering
+
+---
+
+## 📦 Selected Projects
+
+### ChainLedger
+Multichain ledger and indexing backend exploring deterministic portfolio computation and rebuildable state models.
+
+### Solana Liquidity Migration Indexer
+Real-time Solana indexing pipeline detecting Raydium liquidity pool migrations and enriching tokens with market data.
+
+---
+
+## ⚙️ Technology
+
+Go • TypeScript • PostgreSQL • Redis • Docker • AWS • GCP  
+Solana • Ethereum (EVM) • Bitcoin
+
+---
+
+## 📫 Contact
+
+LinkedIn: https://linkedin.com/in/olalekan-adekola  
+Email: adekola.olalekan01@gmail.com
